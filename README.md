@@ -1,4 +1,4 @@
-# spacehound
+# SpaceHound
 
 Storage audit tool for Linux/Unix. Version 0.1
 
